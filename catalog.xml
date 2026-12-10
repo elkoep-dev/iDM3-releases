@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<FirmwareCatalog Schema="2" Sequence="29" Generated="2026-12-03T08:13:01Z" ValidUntil="2027-06-01T08:13:01Z">
+<FirmwareCatalog Schema="2" Sequence="30" Generated="2026-12-10T07:28:02Z" ValidUntil="2027-06-08T07:28:02Z">
   <Item Component="Firmwares" Kind="Firmware" Model="A-IBUS-SLAVE" Version="02.08.00" Target="Firmwares\A-IBUS-SLAVE_02.08.00.zip" Source="firmwares/A-IBUS-SLAVE_02.08.00.zip" Size="23017" Sha256="67e27e62eaa67f26bd9e84bfd5935e34f0b708a50915f5e8ccaf5c49706928b6" Channel="Stable">
     <Note Lang="en">Bug fixes and improvements.</Note>
   </Item>
@@ -615,7 +615,10 @@
     <Note Lang="en">Bug fixes and improvements.</Note>
   </Item>
   <Item Component="Root" Kind="Content" Model="announcements.xml" Version="3.7.1" Target="announcements.xml" Source="content/announcements.xml" Size="3301" Sha256="ad1bd7576dd1ff0c6b35194d90b665ac4b7530af1ae070c5e9787c122cda6889" Channel="Stable" />
-  <Item Component="release-notes" Kind="Content" Model="release-notes/idm3.xml" Version="3.7.1" Target="release-notes\idm3.xml" Source="content/release-notes/idm3.xml" Size="8963" Sha256="49e2bffcac33e2f1804493119b45eed7dac6934d855885dc2b70599f1acefd0e" Channel="Stable" />
+  <Item Component="release-notes" Kind="Content" Model="release-notes/idm3.xml" Version="3.7.1" Target="release-notes\idm3.xml" Source="content/release-notes/idm3.xml" Size="9028" Sha256="43f79176c376dc6bc4341fd4c6485608baba2c58612a2812e9a5ccedd6a20a12" Channel="Stable" />
+  <Release Version="3.7.1" Rev="10" Channel="Stable" Published="2026-12-10" Installer="https://github.com/elkoep-dev/iDM3-releases/releases/download/v3.7.1-rev10/IDM3_3.7.1_Rev10_Setup.exe" Size="19778230" Sha256="0cd752abd8debe65bf260eece399d2876b294f50b6e337b3e473dec43a4a3ec7">
+    <Note>Fixed copying values from DALI to Modbus UDP.</Note>
+  </Release>
   <Release Version="3.7.1" Rev="9" Channel="Stable" Published="2026-12-03" Installer="https://github.com/elkoep-dev/iDM3-releases/releases/download/v3.7.1-rev9/IDM3_3.7.1_Rev9_Setup.exe" Size="19776225" Sha256="b01b295c60450b0930be6d8a3920251dcab2bad3fbec7a6e6df67b40b38ca16c">
     <Note>Fixed copying bits to Modbus registers.</Note>
     <Note>Fixed incorrect Modbus UDP slave register values when copying relay states and analog output levels.</Note>

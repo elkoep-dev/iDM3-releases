@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ReleaseNotes Product="iDM3">
-  <Release Version="3.7.1" Published="2026-12-03" Url="https://github.com/elkoep-dev/iDM3-releases/releases/download/v3.7.1-rev9/IDM3_3.7.1_Rev9_Setup.exe">
+  <Release Version="3.7.1" Published="2026-12-10" Url="https://github.com/elkoep-dev/iDM3-releases/releases/download/v3.7.1-rev10/IDM3_3.7.1_Rev10_Setup.exe">
+    <Note>Fixed copying values from DALI to Modbus UDP.</Note>
     <Note>Fixed copying bits to Modbus registers.</Note>
     <Note>Fixed incorrect Modbus UDP slave register values when copying relay states and analog output levels.</Note>
     <Note>Network CU search shows the iNELS address and can add the selected CU to a project, connect and optionally read its project.</Note>
